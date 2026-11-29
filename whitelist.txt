@@ -47,6 +47,8 @@
 @@||cdn.perfops.net^
 @@||ip-api.com^
 @@||ipwho.is^
+@@||api.ipapi.is^
+@@||freeipapi.com^
 
 ! ======================================================================
 ! DNS Rebind Protection Exceptions (Prevent False Positives)
